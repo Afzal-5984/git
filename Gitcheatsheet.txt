@@ -20,6 +20,49 @@ git add .
 #to untrack a file 
 git restore --staged fileName
 
+#to comback on previous mode
+gti restore filename
+
+#back command for backing on step
+cd .. 
+
+#to inside file
+ cd filename
+
+#to see the all content present in directory
+ls 
+
+#to see the content in commit
+git show
+
+#to push our file in push 
+git stash   
+
+#to see the present files in stash.
+git stash show 
+
+#to see the list of stash
+git stash list
+
+#to make a directory
+mkdir filename 
+
+#to remove a directory
+rmdir filename 
+
+#to make a file 
+touch filename.extension
+
+#to remove a file 
+rm filename.extension
+
+#to open vi editor to edit our file
+vi filename.extension
+
+#to see the content of file 
+cat filename.extension
+
+ 
 #to commit a file in local repository
 git commit -m "message"
 
@@ -31,6 +74,9 @@ git push origin main
 #to go a commit back 
 git revert head
 #with this a new history is created and the previous commit that we want to revert is also present in logs
+
+#force is only mandatory when git is not allowing to move to a particular commit 
+git reset commitId 
 
 #to revert without head
 git reset --force commitId 
